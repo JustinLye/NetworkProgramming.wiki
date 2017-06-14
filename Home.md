@@ -1,6 +1,6 @@
 Welcome to the NetworkProgramming wiki!
 
-This project has the following objectives:
+**# **Project Objectives****
     1. Implement pair of client-server applications that can communicate on local host
     2. Implement server application that can support 2 or more client applications connected simultaneously
     3. Implement server application that supports multiple client connections on windows and Linux
