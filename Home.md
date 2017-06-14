@@ -1,6 +1,6 @@
 Welcome to the NetworkProgramming wiki!
 
-**Your comments or suggestions are welcome! Especially if you have any suggestions for improvements or can shed light on any problems I have described on the _Errors_ page.**
+**Your comments or suggestions are welcome! Especially if you have any suggestions for improvements or can shed light on any problems I have described on the _Issues_ page.**
 
 # Project Objectives
 1. Implement pair of client-server applications that can communicate on local host
@@ -14,4 +14,3 @@ Welcome to the NetworkProgramming wiki!
 # Wiki Organization
 * __Classes__ describe the class objects used in the project
 * __Status__ is the current status of activity on the project
-* __Errors__ are descriptions of errors or problems I am currently having.
