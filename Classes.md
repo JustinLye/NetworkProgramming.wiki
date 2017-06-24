@@ -13,4 +13,4 @@
 
 # Application_error_message
 
-[Log_file] (wiki/Log_file.md)
+[Log_file](Log_file)
